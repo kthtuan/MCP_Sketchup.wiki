@@ -1,5 +1,7 @@
 # Từ DXF đến mô hình
 
+**Tiếng Việt** · [English](DXF-to-model)
+
 `read_drawing` đọc **DXF dạng ASCII** trên máy, tối đa 64 MB. Với DWG, lưu một bản sao sang DXF ASCII. Công cụ chưa đọc trực tiếp PDF hoặc DXF nhị phân.
 
 ## 1. Nhận diện mặt bằng

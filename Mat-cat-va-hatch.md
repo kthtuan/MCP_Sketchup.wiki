@@ -1,5 +1,7 @@
 # Mặt cắt và hatch
 
+**Tiếng Việt** · [English](Sections-and-hatching)
+
 Section Fill gốc của SketchUp chỉ tô một màu. Plugin dựng mặt cắt thật và tô hatch theo vật liệu, dùng được trong scene và LayOut.
 
 ## Chuẩn bị mô hình
@@ -15,7 +17,7 @@ Bấm **Section Hatch** trên thanh công cụ.
 1. Đánh dấu các section cần tô, kể cả section plane bạn tự đặt.
 2. Với từng vật liệu, chọn mẫu, tỉ lệ, màu nền, màu nét, kiểu tô hoặc ảnh riêng.
 3. Nhập tỷ lệ in của từng section nếu muốn nét cắt dày đúng theo tỷ lệ.
-4. Bấm **Apply**. Cài đặt được lưu trong file `.skp`.
+4. Bấm **Apply to ticked sections**. Cài đặt được lưu trong file `.skp`.
 
 Mẫu có sẵn: ANSI31, ANSI32, ANSI33, ANSI37, bê tông, vữa trát, cách nhiệt, gỗ, đất, đá, kính, màng chống thấm và tô đặc. Plugin tự đoán mẫu theo tên tag hoặc vật liệu; bạn đổi lại được từng dòng.
 
@@ -49,4 +51,4 @@ Mẫu có sẵn: ANSI31, ANSI32, ANSI33, ANSI37, bê tông, vữa trát, cách n
 
 - Section plane phải nằm ở gốc mô hình. Plane nằm trong group chưa tô được.
 - Khi style đang dùng không hiện được texture, scene của mặt cắt nhận style riêng; style cũ giữ nguyên. Undo không hoàn tác việc gán style này.
-- Mặt cắt không tự cập nhật khi bạn sửa mô hình. Bấm **Apply** lại hoặc gọi `update_section`.
+- Mặt cắt không tự cập nhật khi bạn sửa mô hình. Bấm **Apply to ticked sections** lại hoặc gọi `update_section`.

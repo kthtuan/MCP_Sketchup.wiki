@@ -1,5 +1,7 @@
 # Công cụ MCP
 
+**Tiếng Việt** · [English](MCP-tools)
+
 Plugin có **36 công cụ cục bộ**, khai báo trong [gateway.mjs](https://github.com/kthtuan/MCP_Sketchup/blob/main/node/lib/gateway.mjs). Kích thước tính bằng mm.
 
 ## Xem và đo

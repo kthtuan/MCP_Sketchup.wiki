@@ -1,5 +1,7 @@
 # Thư viện cửa
 
+**Tiếng Việt** · [English](Door-library)
+
 Bấm **Doors and Windows** trên thanh công cụ, hoặc **Extensions → AI Sketch Bridge → Doors and Windows…**. AI dùng cùng thư viện này qua công cụ `place_doors`.
 
 | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/wood_panel.png" height="110" alt="Gỗ"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/alu_sliding.png" height="110" alt="Nhôm kính"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/glass_door.png" height="110" alt="Kính cường lực"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/wood_arch_fan.png" height="110" alt="Vòm"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/round_cross.png" height="110" alt="Tròn"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/glass_block.png" height="110" alt="Gạch kính"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/vent_petals.png" height="110" alt="Bông gió"> | <img src="https://raw.githubusercontent.com/kthtuan/MCP_Sketchup/main/ai_sketch_bridge/ui/doors/fins_vertical.png" height="110" alt="Lam"> |

@@ -1,5 +1,7 @@
 # An toàn và hồ sơ dự án
 
+**Tiếng Việt** · [English](Safety-and-project-record)
+
 Khi làm trên hồ sơ thật, hãy lưu một bản sao và giữ chế độ xác nhận từng lệnh.
 
 ## Tự động duyệt

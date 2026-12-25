@@ -1,5 +1,7 @@
 # Tag và vật liệu
 
+**Tiếng Việt** · [English](Tags-and-materials)
+
 Bấm **Load Tag Template** trên thanh công cụ. AI làm việc này bằng `setup_tags`.
 
 | Lựa chọn | Nội dung |

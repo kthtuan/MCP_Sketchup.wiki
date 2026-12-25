@@ -1,5 +1,7 @@
 # Cài đặt và cập nhật
 
+**Tiếng Việt** · [English](Installation)
+
 Chạy SketchUp Desktop và ứng dụng AI trên **cùng máy, cùng tài khoản người dùng**.
 
 ## Chọn đúng tệp

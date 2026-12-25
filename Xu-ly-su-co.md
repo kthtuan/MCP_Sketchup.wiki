@@ -1,5 +1,7 @@
 # Xử lý sự cố
 
+**Tiếng Việt** · [English](Troubleshooting)
+
 ## Kết nối
 
 | Hiện tượng | Cách kiểm tra |

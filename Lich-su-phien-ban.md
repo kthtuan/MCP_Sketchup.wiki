@@ -1,5 +1,7 @@
 # Lịch sử phiên bản
 
+**Tiếng Việt** · [English](Version-history)
+
 Trang này tóm tắt thay đổi người dùng thấy được. Danh sách đầy đủ nằm ở [Releases](https://github.com/kthtuan/MCP_Sketchup/releases).
 
 | Phiên bản | Ngày | Thay đổi chính |

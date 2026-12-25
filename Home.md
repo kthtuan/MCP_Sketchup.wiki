@@ -1,5 +1,7 @@
 # AI Sketch Bridge cho SketchUp
 
+**Tiếng Việt** · [English](Home-EN)
+
 AI Sketch Bridge kết nối SketchUp Desktop với ứng dụng AI hỗ trợ MCP trên cùng máy, như ChatGPT (Codex), Claude Desktop và Antigravity. Bạn trò chuyện với AI trong ứng dụng đó; AI đọc bản vẽ DXF, dựng hình và đo lại kích thước ngay trong mô hình đang mở. Theo mặc định, bạn duyệt từng thay đổi trong SketchUp.
 
 Plugin cũng có hai bảng dùng trực tiếp trên thanh công cụ, không cần qua AI: **Doors and Windows** (thư viện cửa) và **Section Hatch** (hatch mặt cắt).
